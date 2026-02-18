@@ -15,7 +15,7 @@ Pré requisitos:
 Instalação:
 
 1) Clone o projeto
-git clone <url-do-repositorio>
+git clone https://github.com/renanguirado/keeggo.git
 
 2) Entre na pasta
 cd automacao
